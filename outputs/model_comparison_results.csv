@@ -1,0 +1,5 @@
+model,RMSE,MAE,MAPE_%
+Ensemble (weighted avg),0.552,0.438,1.875
+Prophet,0.562,0.433,1.848
+XGBoost,0.585,0.508,2.211
+SARIMA,0.861,0.693,2.958
