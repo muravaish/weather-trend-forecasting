@@ -12,8 +12,6 @@ Built for the PM Accelerator technical assessment (Advanced track).
 >
 > — [pmaccelerator.io/about-us](https://www.pmaccelerator.io/about-us)
 
-*(Verify wording against the live site before final submission — organizations occasionally update their mission copy.)*
-
 ---
 
 ## 📊 Dataset
@@ -120,8 +118,10 @@ Both methods flag the same handful of sharp single-day dips. Investigation trace
 
 ## 📹 Demo Video
 
-*(Add your Google Drive / YouTube / Vimeo link here before submission.)*
+https://drive.google.com/file/d/1CCw8U2koe39ohOw96o42rBpa5_rw2WKE/view?usp=sharing
 
 ## 👤 Author
 
-*(Add your name / LinkedIn / contact here.)*
+Vaishmitha Muralitharan
+www.linkedin.com/in/vaishmitha-muralitharan
++94 776585217
